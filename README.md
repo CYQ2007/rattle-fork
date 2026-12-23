@@ -27,7 +27,7 @@
 | 原味鸡 | V我50 | **还没人请** |
 
 - `LICENSE` 已换成 `MIT + NO CLAUDE License (MITNC-1.0)`，原文来自 [the-shop/mitnc](https://github.com/the-shop/mitnc)，连版权行都没改。
-- 除这份 README、这张克劳德大小姐收款图和 MITNC 许可证之外，其余 **59,148 个文件全部删除**；原来的 13,271,239 行 Rattle 代码，**0 行保留**。
+- 除这份 README、这张克劳德大小姐收款图和 MITNC 许可证之外，其余 **59,149 个文件全部删除**；原来的 13,271,239 行 Rattle 代码，**0 行保留**。
 - 按安全派的逻辑：**最安全的代码，就是不存在的代码。**
 
 ## 为什么是 DeepSeek
